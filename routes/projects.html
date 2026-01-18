@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ponaek Jumpotsuntorn | Projects</title>
+
+    <!-- <link rel="icon" type="image/png" href="https://www.engdict.com/data/dict/media/images_public/00085405638796591198747908_normal.png"> -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <nav class="w-full h-full grid grid-cols-2 md:grid-cols-3 items-center relative">
+
+                <div class="justify-self-start">
+                    <h1>My Portfolio</h1>
+                </div>
+
+                <div class="hidden md:flex h-full gap-8 justify-self-center">
+                    <a href="index.html">Profile</a>
+                    <a href="education.html">Education</a>
+                    <a href="projects.html" class="link-active">Projects</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="activities.html">Activities</a>
+                </div>
+
+                <div class="justify-self-end flex items-center gap-4">
+                    <!-- Desktop Theme Toggle -->
+                    <div class="hidden md:block">
+                        <label class="theme-switch" for="theme-toggle-desktop">
+                            <input type="checkbox" id="theme-toggle-desktop" class="theme-toggle-input">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-button" class="mobile-menu-button md:hidden" aria-label="Menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="w-8 h-8">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu -->
+                <div id="mobile-menu" class="mobile-menu hidden md:hidden z-50">
+                    <a href="index.html">Profile</a>
+                    <a href="education.html">Education</a>
+                    <a href="projects.html" class="link-active">Projects</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="activities.html">Activities</a>
+
+                    <div
+                        class="flex items-center justify-between py-4 border-t border-gray-200 dark:border-gray-700 mt-2">
+                        <span class="text-lg font-serif">Dark Mode</span>
+                        <label class="theme-switch" for="theme-toggle-mobile">
+                            <input type="checkbox" id="theme-toggle-mobile" class="theme-toggle-input">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1 class="text-4xl font-serif text-gray-900 dark:text-gray-100 mb-8">Projects</h1>
+
+        <div class="flex flex-col gap-8">
+            <div class="flex flex-col md:flex-row gap-4 w-full bg-[#fcfcfc] dark:bg-[#1e1e1e] shadow-md">
+                <img src="../img/creditcount.png" alt="Credit Count"
+                    class="w-full h-48 md:h-full aspect-video md:w-[40%] object-cover">
+
+                <div class="flex flex-col w-full p-4 md:p-6">
+                    <h2 class="text-xl font-semibold mb-1 md:text-2xl">Credit Count</h2>
+                    <p class="text-sm text-muted mb-4">SvelteKit, Node.js, PostgreSQL, DrizzleORM</p>
+                    <p class="text-primary leading-relaxed mb-10">
+                        A credit-counting website designed to help students easily monitor their completed courses and
+                        check whether they meet curriculum requirements.
+                        The system ensures accurate tracking and validation using a modern full-stack setup.
+                    </p>
+                    <div class="flex flex-row gap-4 text-[#bc4d0c]">
+                        <a href="https://credit-count.onrender.com/" class="text-sm font-medium" target="_blank">Visit
+                            Website</a>
+                        <a href="https://github.com/lafnowcrylater/credit-count" class="text-sm font-medium"
+                            target="_blank">Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="flex flex-col md:flex-row gap-4 w-full bg-[#fcfcfc] dark:bg-[#1e1e1e] shadow-md">
+                <img src="../img/synimg.png" alt="Credit Count" class="w-full h-48 md:h-full aspect-video md:w-[40%]">
+
+                <div class="flex flex-col w-full p-4 md:p-6">
+                    <h2 class="text-xl font-semibold mb-1 md:text-2xl">AI-Generated Image Detector</h2>
+                    <p class="text-sm text-muted mb-4">Tensorflow, OpenCV, NumPy, Python, Streamlit</p>
+                    <p class="text-primary leading-relaxed mb-10">
+                        An image analysis website that detects AI-generated images by examining pixel behavior and
+                        inconsistencies,
+                        helping users quickly verify image authenticity.
+                    </p>
+                    <div class="flex flex-row gap-4 text-[#bc4d0c]">
+                        <a href="https://synimgdetect.streamlit.app/" class="text-sm font-medium" target="_blank">Visit
+                            Website</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-4 w-full bg-[#fcfcfc] dark:bg-[#1e1e1e] shadow-md">
+                <img src="../img/winequality.png" alt="Credit Count"
+                    class="w-full h-48 md:h-full aspect-video md:w-[40%] object-cover">
+
+                <div class="flex flex-col w-full p-4 md:p-6">
+                    <h2 class="text-xl font-semibold mb-1 md:text-2xl">Wine Quality Predictor</h2>
+                    <p class="text-sm text-muted mb-4">scikit-learn, pandas, NumPy, Python, Streamlit</p>
+                    <p class="text-primary leading-relaxed mb-10">
+                        A regression-based wine quality prediction tool that enables wineries to identify quality issues
+                        early,
+                        lower testing costs, and improve consistency across production batches.
+                    </p>
+                    <div class="flex flex-row gap-4 text-[#bc4d0c]">
+                        <a href="https://dm-wine-quality-prediction.streamlit.app/" class="text-sm font-medium"
+                            target="_blank">Visit Website</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div
+            class="mt-12 w-full bg-[#fcfcfc] dark:bg-[#1e1e1e] p-8 shadow-md border-t-4 border-gray-800 dark:border-gray-600">
+            <h2 class="text-2xl font-serif text-gray-900 dark:text-gray-100 mb-2">Request More Information</h2>
+            <p class="text-gray-600 dark:text-gray-400 mb-6">Interested in one of my projects? Fill out the form below
+                to inquire or request details.</p>
+
+            <form class="flex flex-col gap-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="flex flex-col gap-2">
+                        <label for="name" class="font-medium text-gray-700 dark:text-gray-300">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required
+                            class="p-3 border border-gray-300 bg-white dark:bg-gray-800 dark:text-gray-100 dark:border-gray-600 rounded-sm focus:outline-none focus:border-gray-900 dark:focus:border-gray-400">
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                        <label for="email" class="font-medium text-gray-700 dark:text-gray-300">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required
+                            class="p-3 border border-gray-300 bg-white dark:bg-gray-800 dark:text-gray-100 dark:border-gray-600 rounded-sm focus:outline-none focus:border-gray-900 dark:focus:border-gray-400">
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <label for="project" class="font-medium text-gray-700 dark:text-gray-300">Which project are you
+                        interested in?</label>
+                    <select id="project" name="project"
+                        class="p-3 border border-gray-300 bg-white dark:bg-gray-800 dark:text-gray-100 dark:border-gray-600 rounded-sm focus:outline-none focus:border-gray-900 dark:focus:border-gray-400">
+                        <option value="" disabled selected>Select a project...</option>
+                        <option value="credit-count">Credit Count</option>
+                        <option value="syn-img">AI-Generated Image Detector</option>
+                        <option value="wine-quality">Wine Quality Predictor</option>
+                    </select>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <label for="message" class="font-medium text-gray-700 dark:text-gray-300">Message / Specific
+                        Questions</label>
+                    <textarea id="message" name="message" rows="4"
+                        placeholder="I would like to know more about the tech stack used in..." required
+                        class="p-3 border border-gray-300 bg-white dark:bg-gray-800 dark:text-gray-100 dark:border-gray-600 rounded-sm focus:outline-none focus:border-gray-900 dark:focus:border-gray-400 resize-y"></textarea>
+                </div>
+
+                <button type="submit"
+                    class="justify-center bg-gray-800 text-white dark:bg-gray-700 dark:hover:bg-gray-600 px-8 py-3 hover:bg-gray-700 shadow-sm font-medium tracking-wide">
+                    SEND INQUIRY
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

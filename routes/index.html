@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ponaek Jumpotsuntorn | Profile</title>
+
+    <!-- <link rel="icon" type="image/png" href="https://www.engdict.com/data/dict/media/images_public/00085405638796591198747908_normal.png"> -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <nav class="w-full h-full grid grid-cols-2 md:grid-cols-3 items-center relative">
+
+                <div class="justify-self-start">
+                    <h1>My Portfolio</h1>
+                </div>
+
+                <div class="hidden md:flex h-full gap-8 justify-self-center">
+                    <a href="index.html" class="link-active">Profile</a>
+                    <a href="education.html">Education</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="activities.html">Activities</a>
+                </div>
+
+                <div class="justify-self-end flex items-center gap-4">
+                    <!-- Desktop Theme Toggle -->
+                    <div class="hidden md:block">
+                        <label class="theme-switch" for="theme-toggle-desktop">
+                            <input type="checkbox" id="theme-toggle-desktop" class="theme-toggle-input">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-button" class="mobile-menu-button md:hidden" aria-label="Menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="w-8 h-8">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M3.75 6.75h16.5
+                                M3.75 12h16.5
+                                m-16.5 5.25h16.5" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu -->
+                <div id="mobile-menu" class="mobile-menu hidden md:hidden z-50">
+                    <a href="index.html" class="link-active">Profile</a>
+                    <a href="education.html">Education</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="activities.html">Activities</a>
+
+                    <div
+                        class="flex items-center justify-between py-4 border-t border-gray-200 dark:border-gray-700 mt-2">
+                        <span class="text-lg font-serif">Dark Mode</span>
+                        <label class="theme-switch" for="theme-toggle-mobile">
+                            <input type="checkbox" id="theme-toggle-mobile" class="theme-toggle-input">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+
+            <div class="col-span-1">
+                <div class="w-full aspect-[3/4]">
+                    <img src="../img/me.jpg" alt="profile-picture" class="w-full max-w-full">
+                </div>
+            </div>
+
+            <div class="col-span-2">
+                <h1 class="text-4xl font-serif text-gray-900 dark:text-gray-100 mb-8">Personal Information</h1>
+
+                <ul class="space-y-2 text-lg text-gray-800 dark:text-gray-300 mb-8 list-none p-0 m-0">
+                    <li>
+                        <span class="font-medium min-w-[100px] inline-block">Name :</span> Ponaek Jumpotsuntorn
+                    </li>
+                    <li>
+                        <span class="font-medium min-w-[100px] inline-block">Nickname :</span> Auto
+                    </li>
+                    <li>
+                        <span class="font-medium min-w-[100px] inline-block">Age :</span> 21
+                    </li>
+                    <li>
+                        <span class="font-medium min-w-[100px] inline-block">Location :</span> Bangkok, Thailand
+                    </li>
+                    <li>
+                        <span class="font-medium min-w-[100px] inline-block">Phone: </span> 0954720032
+                    </li>
+                    <li>
+                        <span class="font-medium min-w-[100px] inline-block">Email :</span> ponaek.j@gmail.com
+                    </li>
+                </ul>
+
+                <div class="text-gray-800 dark:text-gray-300 leading-relaxed space-y-4">
+                    <p>
+                        Detail-oriented and proactive student with a strong problem-solving mindset and a solid foundation in computer science concepts.
+                        Experienced in building and structuring projects with attention to clean design, usability, and correctness.
+                        Comfortable analyzing data, designing systems, and translating requirements into practical solutions.
+                        Demonstrates strong logical thinking through competitive programming and academic projects, with an interest in continuous learning and self-improvement.
+                        Adaptable, disciplined, and able to work effectively with modern development tools in both independent and collaborative environments.
+
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../script.js"></script>
+</body>
+</html>

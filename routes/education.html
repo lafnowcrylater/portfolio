@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ponaek Jumpotsuntorn | Education</title>
+
+    <!-- <link rel="icon" type="image/png" href="https://www.engdict.com/data/dict/media/images_public/00085405638796591198747908_normal.png"> -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <nav class="w-full h-full grid grid-cols-2 md:grid-cols-3 items-center relative">
+
+                <div class="justify-self-start">
+                    <h1>My Portfolio</h1>
+                </div>
+
+                <div class="hidden md:flex h-full gap-8 justify-self-center">
+                    <a href="index.html">Profile</a>
+                    <a href="education.html" class="link-active">Education</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="activities.html">Activities</a>
+                </div>
+
+                <div class="justify-self-end flex items-center gap-4">
+                    <!-- Desktop Theme Toggle -->
+                    <div class="hidden md:block">
+                        <label class="theme-switch" for="theme-toggle-desktop">
+                            <input type="checkbox" id="theme-toggle-desktop" class="theme-toggle-input">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-button" class="mobile-menu-button md:hidden" aria-label="Menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="w-8 h-8">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu -->
+                <div id="mobile-menu" class="mobile-menu hidden md:hidden z-50">
+                    <a href="index.html">Profile</a>
+                    <a href="education.html" class="link-active">Education</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="activities.html">Activities</a>
+
+                    <div
+                        class="flex items-center justify-between py-4 border-t border-gray-200 dark:border-gray-700 mt-2">
+                        <span class="text-lg font-serif">Dark Mode</span>
+                        <label class="theme-switch" for="theme-toggle-mobile">
+                            <input type="checkbox" id="theme-toggle-mobile" class="theme-toggle-input">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1 class="text-4xl font-serif text-gray-900 dark:text-gray-100 mb-8">Education</h1>
+
+        <div class="flex flex-col gap-8">
+            <div
+                class="flex flex-col md:flex-row gap-6 items-center w-full bg-[#fcfcfc] dark:bg-[#1e1e1e] shadow-md p-4 md:p-6">
+
+                <div class="w-32 h-32 md:w-40 md:h-40 flex items-center justify-center bg-inherit">
+                    <img src="../img/kmitl_eng.png" alt="University Logo" class="w-full h-full object-contain p-2">
+                </div>
+
+                <div class="flex flex-col text-center md:text-left">
+                    <h2 class="text-lg md:text-xl font-semibold text-gray-900 dark:text-gray-100 mb-2">
+                        King Mongkut's Institute of Technology Ladkrabang
+                    </h2>
+                    <p class="text-base font-semibold text-gray-700 dark:text-gray-300">
+                        Bachelor of Science in Computer Science
+                    </p>
+                    <p class="text-muted mb-4">2023 - Present</p>
+                    <p class="text-gray-700 dark:text-gray-300">GPA : 3.79</p>
+                </div>
+            </div>
+
+            <div
+                class="flex flex-col md:flex-row gap-6 items-center w-full bg-[#fcfcfc] dark:bg-[#1e1e1e] shadow-md p-4 md:p-6">
+
+                <div class="w-32 h-32 md:w-40 md:h-40 flex items-center justify-center bg-inherit">
+                    <img src="../img/dara.png" alt="School Logo" class="w-full h-full object-contain p-2">
+                </div>
+
+                <div class="flex flex-col text-center md:text-left">
+                    <h2 class="text-lg md:text-xl font-semibold text-gray-900 dark:text-gray-100 mb-2">
+                        Darasamutr Si Racha School
+                    </h2>
+                    <p class="text-base font-semibold text-gray-700 dark:text-gray-300">
+                        High School Diploma
+                    </p>
+                    <p class="text-muted mb-4">2019 - 2022</p>
+                    <p class="text-gray-700 dark:text-gray-300">GPA : 3.77</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="../script.js"></script>
+</body>
+</html>
